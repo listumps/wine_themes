@@ -16,6 +16,7 @@ Selected bunch of windows .msstyles themes gathered from allover the Internet an
 * **Human Theme** (*Orange, Blue, Graphite, Green, Purple, Orange Compact, Blue Compact, Grahite Compact, Green Compact, Purple Compact*)
 * **Capriccio Theme**
 * **Light Theme** (*included in wine >= 8.0*)
+* **Aero Theme** (*included in wine >= 11.3*)
 
 <p float="left">
 	<a href="./images/win_xp_blue_theme.jpg"><img src="./images/win_xp_blue_theme.jpg" width="32%" title="Windows XP Luna Blue Theme" /></a>
